@@ -3,7 +3,7 @@
 **Goal:** know the other search engines and big free knowledge sites, and when
 each one beats Google.
 
-**Time:** about 40 minutes.
+**Time:** about 55 minutes.
 
 ---
 
@@ -90,6 +90,78 @@ Wikipedia's sister projects, all free:
 | [Europeana](https://www.europeana.eu) | Millions of free items from European museums, archives and libraries. |
 | [Library of Congress](https://www.loc.gov) | Free historical photos, maps, newspapers, recordings. |
 
+### Search a library like a librarian
+
+A library website is not like Google. It keeps a **catalogue**: a list where
+every item has labels, such as title, author, subject, language and year. You can
+search and filter by those labels, and that's much more exact than typing words
+and hoping.
+
+Try these on the [Internet Archive](https://archive.org/search) (Lesson 02). Most
+library sites have the same tools under similar names.
+
+**1. Say which label to search.** Typing `achebe` finds books *by* Achebe and
+books *about* Achebe, all mixed up. Put the label first to say which you mean:
+
+```
+creator:achebe
+title:astronomy
+subject:astronomy
+```
+
+(`creator` is the Internet Archive's word for author. On Open Library, use
+`author:` instead.)
+
+**2. Pick the type of thing.** In the **Filters** list on the left, under
+**Media Type**, choose `texts` for books and documents, `audio` for recordings,
+or `movies` for films.
+
+**3. Choose "any" or "all".** This is the one people get wrong most often:
+
+| You want | Type | Texts found (December 2026) |
+|---|---|---|
+| **Any** of these subjects | `subject:(astronomy OR physics)` | about 181,000 |
+| **All** of these subjects | `subject:astronomy AND subject:physics` | about 2,400 |
+
+Too few results? Switch from "all" to "any". Too many? Switch from "any" to
+"all".
+
+**4. Hide what you don't want.** Each filter has a small **eye** button next to
+it: click it to hide those results. Or type `NOT`, for example `title:swahili AND NOT title:dictionary`.
+
+**5. Set the language and the years.** Both are in the Filters list. Old books
+are often free because their copyright has ended, so an early year range is a
+quick way to find them.
+
+**6. Sort the list.** **Sort by** changes the order, for example **All-time views**
+puts the most popular first. Sorting doesn't remove anything; filtering does.
+
+**7. Save the search.** Your words and filters are kept in the page's web address.
+**Bookmark the page** and you can run the same search again next month with one
+click. [Google Scholar](https://scholar.google.com) goes further: click the
+**envelope** icon beside your results and it emails you when new papers match.
+
+**8. Nothing found? Start clean.** An old filter you forgot about is the usual
+reason. Click **Clear all filters** and try again with fewer words.
+
+> **Is it OK to download?** Anyone can upload to the Internet Archive, so being
+> there doesn't prove a book is free to share. Good signs: it's old enough that its
+> copyright has ended, or the author or publisher released it under a Creative
+> Commons licence. If a recent bestseller is there as a free download, be
+> suspicious and leave it. Project Gutenberg and Standard Ebooks check copyright
+> for you, using United States law.
+
+**More catalogues to practise on:**
+
+- **[Project Gutenberg's advanced search](https://www.gutenberg.org/ebooks/):** fill
+  in more than one box (such as Author and Language) and it finds books that match
+  **all** of them.
+- **[Standard Ebooks](https://standardebooks.org/ebooks):** pick a subject, then
+  sort by length or by **reading ease**, which is handy if English isn't your first
+  language.
+- **[Open Library's search tips](https://openlibrary.org/search/howto):** labels like
+  `subject:`, `place:`, `person:` and `language:`.
+
 ---
 
 ## Part 4: Question-and-answer communities
@@ -143,6 +215,9 @@ When you see a claim going viral, check here first:
    one **free** source listed there. Open it.
 3. Find one **free classic book** related to your topic on Project Gutenberg,
    Standard Ebooks, or Google Books (full view).
-4. Ask an AI chatbot for "3 good books about <your topic> with authors."
+4. On the Internet Archive, search for your topic as a `subject:`. Then use **three
+   filters** (type, language and years). Write down how many results you had before
+   and after, then bookmark the page as your saved search.
+5. Ask an AI chatbot for "3 good books about <your topic> with authors."
    Then check each one **really exists** using WorldCat or Google Books. Did any
    turn out to be made up?

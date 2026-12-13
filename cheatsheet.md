@@ -38,6 +38,22 @@ Google has no off switch, and `-ai` or swear words on Google don't work reliably
 `.edu` `.ac.ke` `.ac.uk` → universities · `.gov` `.go.ke` `.gov.uk` → governments ·
 `.int` → international bodies
 
+## Library catalogues (Lesson 03)
+
+Works on the Internet Archive; most library sites have the same tools.
+
+| I want | Do this |
+|---|---|
+| Books **by** someone, not about them | `creator:achebe` (Open Library: `author:achebe`) |
+| A subject, not just a word | `subject:astronomy` |
+| **Any** of these | `subject:(astronomy OR physics)` |
+| **All** of these | `subject:astronomy AND subject:physics` |
+| Hide something | `AND NOT title:dictionary`, or the **eye** button on a filter |
+| Only books, one language, some years | **Filters**: Media Type, Language, Year Published |
+| Run it again later | Bookmark the results page |
+| New papers by email | Google Scholar → **envelope** icon |
+| Nothing found | **Clear all filters**, then use fewer words |
+
 ## Reddit search (Lesson 05)
 
 `subreddit:` `title:` `selftext:` `author:` `flair:` `site:` `self:yes` `AND` `OR` `NOT`
